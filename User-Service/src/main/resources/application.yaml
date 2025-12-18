@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+cognito:
+  client:
+    key: ${aws.key}
+    secret: ${aws.secret}
+    region: ${aws.region}
+    poolId: ${aws.cognito.poolid}
